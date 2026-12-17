@@ -1,6 +1,6 @@
-GTA Vanguard Launcher
+# GTA Vanguard Launcher
 
-Welcome to the official GTA Vanguard Launcher!
+***Welcome to the official GTA Vanguard Launcher!***
 
 A dedicated Android launcher designed to provide players with easy access to the GTA Vanguard Roleplay server.
 
