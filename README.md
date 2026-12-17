@@ -20,7 +20,7 @@ Screenshots
 
 Download the latest version of GTA Vanguard Launcher from the Releases section.
 
-Latest Release: https://github.com/heyneralc/GTA-Vanguard-Launcher/archive/refs/tags/v1.0.0.zip
+Latest Release:https://github.com/heyneralc/GTA-Vanguard-Launcher
 
 Installation
 
