@@ -1,6 +1,6 @@
 # GTA Vanguard Launcher
 
-***Welcome to the official GTA Vanguard Launcher!***
+***Welcome to the official GTA Vanguard Launcher***
 
 A dedicated Android launcher designed to provide players with easy access to the GTA Vanguard Roleplay server.
 
@@ -20,7 +20,7 @@ Screenshots
 
 Download the latest version of GTA Vanguard Launcher from the Releases section.
 
-Latest Release: "Download APK" (../../releases/latest)
+Latest Release: https://github.com/heyneralc/GTA-Vanguard-Launcher/archive/refs/tags/v1.0.0.zip
 
 Installation
 
